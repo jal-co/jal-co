@@ -1,6 +1,6 @@
-product engineer @ [mastra](https://mastra.ai)
 
-creator of [neon ui](ui.neon.com), [shieldcn](shieldcn.dev), and _many_ more...
+
+ex [mastra](https://mastra.ai), creator of [neon ui](ui.neon.com), [shieldcn](shieldcn.dev), and _many_ more...
 
 all projects on my [website](https://justinlevine.me)
 
